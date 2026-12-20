@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>This Week in AI — Dec 20, 2026</title>
+    <!-- Back link -->
+    <style>
+        .back-bar {
+            background: #1a1612;
+            padding: 12px 24px;
+            text-align: center;
+        }
+        .back-bar a {
+            color: #e8531a;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 14px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .back-bar a:hover { text-decoration: underline; }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f9fafb;
+            color: #111827;
+            padding: 32px 16px;
+        }
+        .wrapper {
+            max-width: 660px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+        }
+        .banner {
+            background: #111827;
+            color: #ffffff;
+            padding: 28px 24px;
+        }
+        .banner h1 {
+            font-size: clamp(20px, 5vw, 26px);
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+        .banner .date {
+            font-size: clamp(12px, 3vw, 14px);
+            color: #9ca3af;
+            margin-top: 4px;
+        }
+        .content { padding: 28px 24px; }
+        section { margin-bottom: 36px; }
+        section h2 {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #6b7280;
+            border-bottom: 1px solid #e5e7eb;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+        section h3 {
+            font-size: clamp(16px, 4vw, 17px);
+            font-weight: 600;
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+        section h3 a { color: #111827; text-decoration: none; }
+        section h3 a:hover { text-decoration: underline; }
+        p {
+            font-size: clamp(15px, 3.5vw, 16px);
+            line-height: 1.7;
+            color: #374151;
+            margin-bottom: 10px;
+        }
+        p.why {
+            font-size: clamp(14px, 3.2vw, 15px);
+            color: #6b7280;
+            font-style: italic;
+            margin-top: 10px;
+            margin-bottom: 0;
+            padding-top: 8px;
+            border-top: 1px dashed #e5e7eb;
+        }
+        .story {
+            margin-bottom: 28px;
+            padding-bottom: 28px;
+            border-bottom: 1px solid #f3f4f6;
+        }
+        .story:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+        ul { list-style: none; padding: 0; }
+        ul li {
+            font-size: clamp(14px, 3.5vw, 15px);
+            line-height: 1.7;
+            color: #374151;
+            padding: 8px 0;
+            border-bottom: 1px solid #f3f4f6;
+        }
+        ul li:last-child { border-bottom: none; }
+        ul li a { color: #2563eb; text-decoration: none; font-weight: 600; }
+        ul li a:hover { text-decoration: underline; }
+        .footer-section {
+            background: #f9fafb;
+            border-top: 1px solid #e5e7eb;
+            padding: 20px 24px;
+            font-size: clamp(12px, 3vw, 13px);
+            color: #9ca3af;
+            text-align: center;
+        }
+        @media (max-width: 480px) {
+            body { padding: 0; }
+            .wrapper { border-radius: 0; }
+            .banner { padding: 20px 16px; }
+            .content { padding: 20px 16px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="back-bar">
+        <a href="../index.html">← Back to This Week in AI</a>
+    </div>
+    <div class="wrapper">
+        <div class="banner">
+            <h1>🤖 This Week in AI</h1>
+            <div class="date">Dec 20, 2026</div>
+        </div>
+        <div class="content">
+            <section id="intro">
+The open-source community is drawing a hard line against Anthropic's ecosystem. It's been a tense week as developers push back on API pricing and copyright concerns, while researchers grapple with the hidden environmental and hardware costs scaling the industry.
+</section>
+
+<section id="top-stories">
+<div class="story">
+<h3><a href="https://github.com/the-shop/mitnc">MIT + NO CLAUDE License (MITNC-1.0)</a></h3>
+<p>Developers have created a tongue-in-cheek yet serious new open-source license explicitly forbidding Anthropic from using their code for training or API interactions. The repo sparked massive discussion on Hacker News as a symbol of growing friction between independent creators and frontier labs.</p>
+<p class="why"><strong>💡 Why it matters:</strong> It highlights how deep the community's anxiety runs regarding data scraping and proprietary platform lock-in.</p>
+</div>
+
+<div class="story">
+<h3><a href="https://twitter.com/mark_k/status/2134189805395120497">Anthropic is becoming one of the greatest threats to scientific freedom</a></h3>
+<p>A viral thread accused Anthropic of tightening its grip on scientific workflows, drawing hundreds of comments and heavy debate over data ownership and academic independence. Researchers are increasingly worried about relying on closed models for publishing and peer review.</p>
+<p class="why"><strong>💡 Why it matters:</strong> Heavy reliance on a single corporate API for scientific discovery creates massive vulnerabilities for researchers.</p>
+</div>
+
+<div class="story">
+<h3><a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">Don't pay Claude API rates</a></h3>
+<p>A popular new blog post outlines strategies for dodging high third-party LLM costs by optimizing workflows and leveraging alternative architectures. Developers are looking for ways to build production apps without breaking the bank on token fees.</p>
+<p class="why"><strong>💡 Why it matters:</strong> High API pricing is forcing developers to get creative with local models and cost-cutting workarounds.</p>
+</div>
+
+<div class="story">
+<h3><a href="https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/">The shocking methane math of the data center boom</a></h3>
+<p>New MIT Tech Review reporting reveals that companies rushing to power massive data centers are relying on gas engines that leak substantial amounts of methane. These emissions threaten to undermine climate goals just as compute demands skyrocket.</p>
+<p class="why"><strong>💡 Why it matters:</strong> The hidden environmental cost of AI infrastructure is turning out to be much worse than previously estimated.</p>
+</div>
+</section>
+
+<section id="research">
+<h3><a href="https://tldr.takara.ai/p/2612.22689">Evaluating Recursive Self-Improvement for Agent Token Efficiency</a></h3>
+<p>This paper looks at whether recursive self-improvement can lower the total token cost of running multi-step AI agents. It's a handy read if you're trying to stop complex agent workflows from eating up your entire cloud budget.</p>
+
+<h3><a href="https://tldr.takara.ai/p/2612.22714">DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving</a></h3>
+<p>The authors propose a smarter way to compress KV caches without destroying attention scores in long-context models. Perfect timing if you're wrestling with memory limits while serving massive context windows in production.</p>
+
+<h3><a href="https://tldr.takara.ai/p/2612.25794">Emergent Effective Physics Inside Frozen Neural World Models</a></h3>
+<p>Researchers tested how AI "scientists" discover physical laws inside pre-trained world models and whether they can spot when the simulator is feeding them bad data. It's a fascinating look at how neural nets model reality under the hood.</p>
+</section>
+
+<section id="quick-hits">
+<ul>
+<li><a href="https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again">City Wikis could make the internet kinda fun again</a> — An entertaining argument for bringing back hyper-local, human-edited community sites.</li>
+<li><a href="https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026">These 10 charts show what changed in AI in 2026</a> — MIT Tech Review's visual recap of a wild year across research and cybersecurity.</li>
+<li><a href="https://sshu.sh/">SSHush – a policy-aware SSH agent</a> — A neat utility for managing your SSH credentials with tighter policy controls.</li>
+<li><a href="https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/">Signal Desktop Retains Contact Info After You Delete a Chat</a> — A security breakdown showing that deleting chats doesn't always wipe everything from your local disk.</li>
+<li><a href="https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html">Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel</a> — A delightful palate cleanser about a nonagenarian making art out of medical imaging.</li>
+</ul>
+</section>
+
+<section id="footer">
+See you next Sunday ✌️
+</section>
+        </div>
+        <div class="footer-section">
+            Built by a curious human and a few neural networks 🔗
+            <div style="margin-top: 8px; font-size: 11px; color: #d1d5db;">
+                ⚠️ AI can make mistakes — please double-check important information.
+            </div>
+        </div>
+    </div>
+</body>
+</html>
